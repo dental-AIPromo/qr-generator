@@ -1,6 +1,6 @@
-# QRコード ジェネレーター (Private source)
+# QRコード ジェネレーター
 
-このリポジトリはブラウザ完結型のQRコード生成ツール（初期版）の Private source です。
+ブラウザ完結型のQRコード生成ツールです。ソースは private リポジトリ（dental-AIPromo/qr-generator-src）で管理し、ビルド成果物を public リポジトリ（dental-AIPromo/qr-generator）の GitHub Pages で公開しています。
 
 サイト名と公開 URL:
 - 表示名: QRコード ジェネレーター
@@ -31,3 +31,4 @@ Supported output formats and constraints:
 - EPS: ベクター出力（基本モジュールを PostScript 命令で生成）。中央要素の埋め込みは未対応です。現状、EPS は中央要素が無い単純な QR のみサポートし、デザイン要素がある場合は UI で選択不可または生成時にエラーになります。
 
 Note: ベクター形式（SVG/EPS）は、中央要素（画像/文字/アイコンなど）を Canvas 上で合成した結果を安全に反映できないため、その組合せでは選択肢を表示しません。デザインを含む QR は PNG/JPEG をご利用ください。
+
